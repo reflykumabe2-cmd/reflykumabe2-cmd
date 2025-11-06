@@ -1,16 +1,20 @@
-## Hi there 👋
+# 👋 こんにちは！隈部貴裕です
+Webデザインとコーディングの勉強をしています。  
+HTML / CSS / JavaScript を使った制作を中心に練習中です。
 
-<!--
-**reflykumabe2-cmd/reflykumabe2-cmd** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+## 🛠 スキル
+- HTML / CSS（Flexbox, Grid）
+- JavaScript（基本的なDOM操作）
+- Visual Studio Code / GitHub
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🎨 ポートフォリオ
+- [作品1：LP模写（HTML/CSS）](リンクをここに)
+- [作品2：簡単なJSアニメーション](リンクをここに)
+
+---
+
+## 📫 連絡先
